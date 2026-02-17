@@ -1,0 +1,22 @@
+[
+    {
+        "id": "1",
+        "username": "TestUser"
+    },
+    {
+        "id": "2",
+        "username": "AnotherUser"
+    },
+    {
+        "id": "3",
+        "username": "ThirdUser"
+    },
+    {
+        "id": "4",
+        "username": "FourthUser"
+    },
+    {
+        "id": "5",
+        "username": "FifthUser"
+    }
+]
